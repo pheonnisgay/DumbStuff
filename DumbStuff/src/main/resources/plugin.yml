@@ -1,0 +1,23 @@
+name: DumbStuff
+version: '${project.version}'
+main: de.cooltechno.dumbstuff.Main
+api-version: '1.21'
+authors: [Cooltechno]
+description: This is just a fun project to learn and code funny stuff
+commands:
+  TnTMode:
+    description: spawns TnT where you look
+  LightningMode:
+    description: strikes Lightning at the Entity the player is looking at
+  vanish:
+    description: makes you invisible to other players on the server
+    aliases:
+      - v
+  Troll:
+    description: opens a troll inv
+  gm:
+    description: you can easily change your or other peoples gamemode
+  test:
+    description: lets you test different feature
+  servcheck:
+    description: lets you see the online players of another server with a simple command
